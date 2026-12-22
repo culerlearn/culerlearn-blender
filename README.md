@@ -1,2 +1,5 @@
-# blender-4-build-an-environment
-Project file for Blender 4 Build an Environment
+# culerlearn-blender
+
+Project files for the CulerLearn Blender courses.
+
+- `blender-4-environment`: Blender 4: Build an Environment
